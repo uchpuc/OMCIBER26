@@ -8,5 +8,5 @@
     }
   },
   // Comandos que se ejecutarán automáticamente al encender la máquina de tus alumnos
-  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y netcat-traditional && pip install requests pycryptodome pwntools"
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y netcat-traditional nmap binwalk libimage-exiftool-perl gobuster john sqlmap steghide radare2 && pip install requests pycryptodome pwntools"
 }
