@@ -1,0 +1,12 @@
+{
+  "name": "Entorno Alpha C0ders CTF",
+  "image": "[mcr.microsoft.com/devcontainers/python:3.11](https://mcr.microsoft.com/devcontainers/python:3.11)",
+  "features": {
+    "ghcr.io/devcontainers/features/common-utils:2": {
+      "installZsh": false,
+      "configureZshAsDefaultShell": false
+    }
+  },
+  // Comandos que se ejecutarán automáticamente al encender la máquina de tus alumnos
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y netcat-traditional && pip install requests pycryptodome pwntools"
+}
